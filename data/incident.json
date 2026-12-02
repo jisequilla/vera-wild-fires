@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-01T03:27:09+01:00",
+    "updatedAt": "2026-12-02T17:13:27+01:00",
     "incidentName": "Incendio de Los Gallardos–Bédar (Almería)",
     "startedAt": "2026-07-09T17:00:00+02:00",
     "liveLabel": "En seguimiento",
@@ -1982,7 +1982,7 @@
     },
     "firms": {
       "url": "./data/firms/heatspots.json",
-      "fetchedAtUtc": "2026-12-01T02:27Z",
+      "fetchedAtUtc": "2026-12-02T16:13Z",
       "attribution": "NASA FIRMS (VIIRS/MODIS), últimas 24 h"
     }
   }
