@@ -8,20 +8,20 @@
   },
   "firms": {
     "url": "./data/firms/heatspots.json",
-    "fetchedAtUtc": "2026-12-06T00:59Z",
+    "fetchedAtUtc": "2026-12-06T08:56Z",
     "attribution": "NASA FIRMS (VIIRS/MODIS), últimas 24 h"
   },
   "aemet": {
     "municipio": "Vera (04100)",
-    "fetchedAtUtc": "2026-12-06T00:59Z",
+    "fetchedAtUtc": "2026-12-06T08:56Z",
     "proximas12h": {
-      "vientoDir": "O",
-      "vientoKmh": 7,
-      "rachasKmh": 19,
-      "tempMaxC": 16,
-      "humedadMinPct": 57
+      "vientoDir": "N",
+      "vientoKmh": 15,
+      "rachasKmh": null,
+      "tempMaxC": 18,
+      "humedadMinPct": 50
     },
-    "resumen": "O 7 km/h (rachas 19) · máx 16 °C · HR mín 57 %",
+    "resumen": "N 15 km/h (rachas s/d) · máx 18 °C · HR mín 50 % (agregado diario)",
     "attribution": "© AEMET OpenData, predicción por municipio"
   }
 }
