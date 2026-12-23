@@ -1,4 +1,22 @@
 {
  "type": "FeatureCollection",
- "features": []
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.09762,
+     37.29097
+    ]
+   },
+   "properties": {
+    "source": "NOAA-20 VIIRS",
+    "acquiredUtc": "2026-12-23T13:03:00Z",
+    "frp": 2.76,
+    "confidence": "nominal",
+    "daynight": "D"
+   }
+  }
+ ]
 }
